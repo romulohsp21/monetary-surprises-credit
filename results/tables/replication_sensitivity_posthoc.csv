@@ -1,0 +1,19 @@
+label,variant,h,m_hc1,se_hc1,first_stage_F_robust,n
+"New loans, long-term free credit, households (real, %)",pre-registered,6,-2.081125891447364,2.129656056755196,13.901249510018621,168
+"New loans, long-term free credit, households (real, %)",pre-registered,12,-2.3532723689731974,1.2919206932116973,12.99093852183583,162
+"New loans, long-term free credit, households (real, %)",STL SA,6,-1.4270724334280942,2.3099893939874696,15.561679585030426,168
+"New loans, long-term free credit, households (real, %)",STL SA,12,-1.9526846834130787,1.3880771420865816,16.27299373272727,162
+"New loans, long-term free credit, households (real, %)",STL SA + level controls,6,-4.7327371913009095,2.601885623978924,6.353728236991988,169
+"New loans, long-term free credit, households (real, %)",STL SA + level controls,12,-4.432023811147374,1.8494980859523389,5.122814829851919,163
+"New loans, long-term free credit, firms (real, %)",pre-registered,6,0.3907725867517584,4.1354979590676555,14.135468323153844,168
+"New loans, long-term free credit, firms (real, %)",pre-registered,12,-0.23920141374038195,2.440571355068854,13.271569443477404,162
+"New loans, long-term free credit, firms (real, %)",STL SA,6,-0.8386959337166662,3.8886840559119067,14.949021500514583,168
+"New loans, long-term free credit, firms (real, %)",STL SA,12,-0.5103986885843277,2.2952775039434754,16.769975313016403,162
+"New loans, long-term free credit, firms (real, %)",STL SA + level controls,6,-8.645004157931567,4.240261175525961,5.59570727082479,169
+"New loans, long-term free credit, firms (real, %)",STL SA + level controls,12,-7.473141668155108,2.640300088656148,4.504836789872283,163
+"New loans, long-term free credit, firms, excl. revolving working capital",pre-registered,6,-0.5141431899401763,4.2444219353227055,13.966374902240396,168
+"New loans, long-term free credit, firms, excl. revolving working capital",pre-registered,12,-0.6365135087867984,2.4173797227688367,13.113611127473822,162
+"New loans, long-term free credit, firms, excl. revolving working capital",STL SA,6,-1.6375806184322375,4.045952339124106,15.130624216724245,168
+"New loans, long-term free credit, firms, excl. revolving working capital",STL SA,12,-0.8292554911495236,2.3031362606374155,16.93308726083511,162
+"New loans, long-term free credit, firms, excl. revolving working capital",STL SA + level controls,6,-10.144451185756168,4.4272852751692655,5.648154999930333,169
+"New loans, long-term free credit, firms, excl. revolving working capital",STL SA + level controls,12,-8.20412510589938,2.5681511420616516,4.634134977341739,163
