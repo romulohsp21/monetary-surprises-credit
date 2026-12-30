@@ -18,7 +18,7 @@ from pathlib import Path
 
 import pandas as pd
 
-AUTHOR = "Rômulo"
+AUTHOR = "Rômulo Henrique Sabino Pereira"
 REPO = "monetary-surprises-credit"
 GITHUB = f"https://github.com/romulohsp21/{REPO}"
 PAGE_URL = f"https://romulohsp21.github.io/{REPO}/"
