@@ -1,17 +1,17 @@
 /* Shared look for the four project pages. Copy this file into each repo as site/style.css;
    build_site.py inlines it, so each page stays a single self-contained index.html. */
 :root {
-  --bg: #fbfaf7;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --ink: #1b1f24;
-  --ink-2: #4a525c;
-  --ink-3: #7a828c;
-  --rule: #e3e0d8;
-  --accent: #0f5c4d;        /* deep green: links, headline numbers */
-  --accent-soft: #e6f0ed;
+  --ink: #000000;
+  --ink-2: #2b2b2b;
+  --ink-3: #6b6b6b;
+  --rule: #e4e4e4;
+  --accent: #000000;        /* black: links, headline numbers */
+  --accent-soft: #f3f3f3;
   --on-accent: #ffffff;
-  --warn: #9a3b12;          /* limitations, failed checks */
-  --warn-soft: #f8ece5;
+  --warn: #000000;          /* limitations: black on light grey */
+  --warn-soft: #f3f3f3;
   --serif: "Source Serif 4", Georgia, serif;
   --sans: "IBM Plex Sans", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -19,8 +19,8 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #14171a; --surface: #1b1f23; --ink: #e8e6e1; --ink-2: #b4b8bd; --ink-3: #868c93;
-    --rule: #2d3237; --accent: #6cc3ad; --accent-soft: #1d2f2a; --on-accent: #0c211c; --warn: #e79a72; --warn-soft: #33241c;
+    --bg: #000000; --surface: #0b0b0b; --ink: #ffffff; --ink-2: #d6d6d6; --ink-3: #9a9a9a;
+    --rule: #262626; --accent: #ffffff; --accent-soft: #161616; --on-accent: #000000; --warn: #ffffff; --warn-soft: #161616;
   }
 }
 * { box-sizing: border-box; }
